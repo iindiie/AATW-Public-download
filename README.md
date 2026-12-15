@@ -21,8 +21,8 @@ Disk image: open it and drag **Globe Trek** to **Applications**. Zip: open it, t
 
 The app is not notarized by Apple, so the first time you open it macOS says it cannot verify it. Click **Done**, then go to **System Settings**, **Privacy & Security**, scroll down and click **Open Anyway** next to Globe Trek. The globe opens in Google Chrome or Microsoft Edge if one is installed, otherwise in your default browser. Quit Globe Trek from the Dock to stop it. Press **Option+M** for settings. Settings are kept in `~/Library/Application Support/Globe Trek`.
 
-SHA-256: Apple Silicon dmg `8aaa62d3502bd4a9ba7af70db3053bf6d41c96b277f279d2b294b871c40c7bd4`, zip `d811ae9b5d61e0e319ba0e2d8f2946285a0ab7043115e87ec1d922f93b4595c8`  
-SHA-256: Intel dmg `e1b57caa72645820b985e12b4ee649dd1639de8617bdc4d68e107ba0482aefaa`, zip `bdadef821f03de85bc624fae817aa1da8a9ba5f2a1d491a41d21518ae4b5d89f`
+SHA-256: Apple Silicon dmg `39d1cef6cc03d62b26707cdd8c76f3315d1fd43ceb35da40539d98152c8775f3`, zip `2ec4b46bc6fbcc57c520eecb45d434b4b470888ffa45abeff56fa764caaf4c67`  
+SHA-256: Intel dmg `159196054f963f9e4d12f4321d5a3dbee4512c739ec5f59a5982abe17ff55eed`, zip `ea0e830f7c60d4271c4f75742bc16eb196935f9d9171c4c9108ac46cf0b4240a`
 
 ## Android (Angela's phone)
 
